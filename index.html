@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VendorPay — get paid without the screenshot chase</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><h1>VendorPay</h1><p>Invoices, partial payments and polite reminders for small vendors — no more “I have sent it” screenshot arguments.</p></header>
+<main>
+<section class="card"><h2>Dashboard</h2><div id="dashboard">No invoices yet.</div>
+<button id="seed">Load sample data</button> <button id="csv">Export CSV</button></section>
+<section class="card"><h2>New invoice</h2>
+<form id="form">
+<label>Your business <input name="vendor" required placeholder="Ada Fabrics"></label>
+<label>Customer <input name="customer" required placeholder="Bola Stores"></label>
+<label>Customer WhatsApp <input name="customerContact" placeholder="+234..."></label>
+<label>Currency <select name="currency"><option>NGN</option><option>USD</option><option>EUR</option><option>GBP</option><option>KES</option><option>GHS</option></select></label>
+<label>Item <input name="itemName" required placeholder="Ankara bundle"></label>
+<label>Qty <input name="qty" type="number" min="1" value="1" required></label>
+<label>Unit price <input name="unitPrice" type="number" min="0" step="0.01" required></label>
+<label>Discount % <input name="discountPct" type="number" min="0" max="100" value="0"></label>
+<label>Tax % <input name="taxPct" type="number" min="0" max="100" value="0"></label>
+<label>Due date <input name="dueDate" type="date" required></label>
+<button>Create invoice</button><p id="error" role="alert"></p></form></section>
+<section class="card"><h2>Invoices</h2><div id="list"></div></section>
+</main>
+<footer>Built for AWS Amplify Your Ideas (#commercial-potential). Data stays in your browser in this demo build.</footer>
+<script type="module" src="app.js"></script>
+</body></html>
